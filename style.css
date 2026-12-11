@@ -1,0 +1,151 @@
+/*page styling*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF3E4;
+    color: #30231F;
+}
+
+
+/*header styling*/
+
+
+h1 {
+    font-size: 24px;
+    color: #e76635;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #FFF3E4;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #E76F35;
+}
+
+
+/*welcome section styling*/
+.welcome-section {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #ffe3c2;
+}
+
+.welcome-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.welcome-section img {
+    width: 400px;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/*login section styling*/
+
+.login-section {
+    background-color: white;
+    width: 380px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 30px;
+
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.login-section h2 {
+    text-align: center;
+    color: #A63F20;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+/*form styling*/
+.login-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-container {
+    min-height: 100vh;
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)), url("images/food.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-section label {
+    font-weight: bold;
+    font-size: 14px;
+    font-family: cursive;
+}
+
+.login-section input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/*forgot password link styling*/
+.login-section a {
+    text-decoration: none;
+    color: #E76F35;
+    font-size: 14px;
+}
+
+.login-section form a {
+    align-self: flex-end;
+}
+
+/*button styling*/
+.login-section button {
+    padding: 10px;
+    background-color: #E76F35;
+    color: #FFF3E4;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-section button:hover {
+    background-color: #A63F20;
+    color: white;
+    font-weight: bold;
+}
+
+/* footer styling */
+footer {
+    background-color: #30231F;
+    padding: 20px 40px;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
