@@ -1,0 +1,281 @@
+<!-- home.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food World</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="home-page">
+
+    <nav class="navbar navbar-expand-lg navbar-palegreen bg-palegreen sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-warning" href="#home">Food World</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#popular">Popular</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#how-to-order">How to Order</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h1 class="display-5">Fresh, hot &amp; delicious food at your door</h1>
+                    <p class="lead">Dosa, puttu, mandi, biryani and more. Order in minutes.</p>
+                    
+                    
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/food.jpg" class="img-fluid rounded-5 shadow" alt="Indian dishes on a table">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="popular" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Popular Dishes</h2>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="images/biryani.jpg" class="card-img-top dish-img" alt="Chicken biryani"
+                            loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Hyderabadi Chicken Biryani</h3>
+                            <p class="card-text text-muted">Basmati rice slow-cooked with tender chicken.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold fs-5">₹230</span>
+                                <button class="btn btn-primary btn-sm">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="images/chinese.jpg" class="card-img-top dish-img" alt="Chilli chicken with rice"
+                            loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Chilli Chicken with Rice</h3>
+                            <p class="card-text text-muted">Crispy chicken in a sweet and spicy sauce.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold fs-5">₹180</span>
+                                <button class="btn btn-primary btn-sm">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="images/arabian.jpg" class="card-img-top dish-img" alt="Chicken mandi" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Chicken Mandi</h3>
+                            <p class="card-text text-muted">Smoky chicken on fragrant Arabian rice.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold fs-5">₹260</span>
+                                <button class="btn btn-primary btn-sm">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="images/kf.jpg" class="card-img-top dish-img" alt="Puttu and kadala curry"
+                            loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Puttu &amp; Kadala Curry</h3>
+                            <p class="card-text text-muted">Steamed rice cylinders with chickpea curry.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold fs-5">₹110</span>
+                                <button class="btn btn-primary btn-sm">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="images/sf.jpg" class="card-img-top dish-img" alt="Banana leaf meals" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Banana Leaf Meals</h3>
+                            <p class="card-text text-muted">Rice, sambar, rasam, poriyal and payasam.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold fs-5">₹140</span>
+                                <button class="btn btn-primary btn-sm">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow">
+                        <img src="images/nf.jpg" class="card-img-top dish-img" alt="North Indian thali" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">North Indian Thali</h3>
+                            <p class="card-text text-muted">Naan, dal, paneer curry, salad and rice.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="fw-bold fs-5">₹250</span>
+                                <button class="btn btn-primary btn-sm">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Our Menu</h2>
+
+            <ul class="nav nav-pills justify-content-center mb-4">
+                <li class="nav-item">
+                    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#south">South Indian</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#chinese">Chinese</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#arabian">Arabian</button>
+                </li>
+            </ul>
+
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="south">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between"><span>Masala Dosa</span><b>₹90</b>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between"><span>Idli Sambar</span><b>₹60</b>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between"><span>Medu Vada</span><b>₹55</b></li>
+                    </ul>
+                </div>
+                <div class="tab-pane fade" id="chinese">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between"><span>Veg Hakka
+                                Noodles</span><b>₹130</b></li>
+                        <li class="list-group-item d-flex justify-content-between"><span>Chicken Fried
+                                Rice</span><b>₹160</b></li>
+                        <li class="list-group-item d-flex justify-content-between"><span>Veg Momos</span><b>₹99</b></li>
+                    </ul>
+                </div>
+                <div class="tab-pane fade" id="arabian">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between"><span>Chicken
+                                Shawarma</span><b>₹110</b></li>
+                        <li class="list-group-item d-flex justify-content-between"><span>Chicken Mandi</span><b>₹260</b>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between"><span>Kebab Platter</span><b>₹280</b>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="offers" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Special Offers</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card text-bg-danger h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">20% OFF</h3>
+                            <p class="card-text">On your first order. Code: WELCOME20</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-bg-dark h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">₹100 OFF</h3>
+                            <p class="card-text">On orders above ₹799. Code: FAMILY100</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-bg-warning h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">20% OFF</h3>
+                            <p class="card-text">On all South Indian dishes. Code: SOUTH20</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-to-order" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">How to Place an Order</h2>
+            <div class="row g-4 text-center">
+                <div class="col-6 col-lg-3">
+                    <h3 class="display-6">1</h3>
+                    <p>Browse the menu</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3 class="display-6">2</h3>
+                    <p>Add dishes to your cart</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3 class="display-6">3</h3>
+                    <p>Enter your delivery details</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3 class="display-6">4</h3>
+                    <p>Enjoy your food in about 30 minutes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Food World</h2>
+            <div class="card mx-auto" style="max-width: 500px;">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><b>Address:</b> 12, Race Course Road, Coimbatore</li>
+                    <li class="list-group-item"><b>Phone:</b> +91 98765 43210</li>
+                    <li class="list-group-item"><b>Email:</b> foodworld@info.com</li>
+                    <li class="list-group-item"><b>Hours:</b> 10:00 AM - 10:00 PM</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 Food World. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

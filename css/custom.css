@@ -1,0 +1,48 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1,
+h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* one green for the whole home page */
+body.home-page {
+    background-color: #fff1e0;
+    color: #212529;
+}
+
+/* navbar */
+.bg-lightorange {
+    background-color: #fff1e0;
+    font-family: Playfair Display;
+    font-weight: 700px;
+}
+
+.navbar-palegreen .nav-link {
+    color: #1f3d1f;
+}
+
+.navbar-palegreen .nav-link:hover {
+    color: #e67e22;
+}
+
+/* dish cards */
+.dish-img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* image background for the login and welcome pages */
+.login-bg,
+.welcome {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../images/food.jpg") center / cover no-repeat fixed;
+}
+
+.welcome .lead {
+    color: #fff;
+}
